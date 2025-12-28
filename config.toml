@@ -1,0 +1,32 @@
+theme = "nord"
+
+[editor]
+scrolloff = 8
+line-number = "relative"
+cursorline = true
+continue-comments = false
+auto-format = false
+bufferline = "always"
+color-modes = true
+popup-border = "all"
+
+[editor.statusline]
+left = ["mode", "spacer", "version-control", "spacer", "file-name", "spacer", "spinner"]
+right = ["diagnostics", "spacer", "selections", "spacer", "position", "spacer", "position-percentage", "spacer"]
+mode.normal = "NORMAL"
+mode.insert = "INSERT"
+mode.select = "SELECT"
+diagnostics = ["warning", "error"]
+workspace-diagnostics = ["warning", "error"]
+
+[editor.cursor-shape]
+insert = "bar"
+normal = "block"
+select = "underline"
+
+[editor.indent-guides]
+render = true
+
+[keys.insert]
+j = { k = "normal_mode" }
+
