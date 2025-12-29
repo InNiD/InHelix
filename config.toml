@@ -12,7 +12,7 @@ color-modes = true
 popup-border = "all"
 
 [editor.statusline]
-left = ["mode", "spacer", "version-control", "spacer", "file-name", "spacer", "spinner"]
+left = ["mode", "spacer", "version-control", "spacer", "file-type", "spacer", "spinner"]
 right = ["diagnostics", "spacer", "selections", "spacer", "position", "spacer", "position-percentage", "spacer"]
 mode.normal = "NORMAL"
 mode.insert = "INSERT"
